@@ -1,0 +1,17 @@
+<button (click)="toggleMessaggio()">
+  {{ mostraMessaggio ? 'Nascondi' : 'Mostra' }} Messaggio
+</button>
+
+<!-- Esempio base di *ngIf -->
+<p *ngIf="mostraMessaggio">
+  Tel Chi El Telun
+</p>
+
+<!-- Esempio avanzato con else -->
+<p *ngIf="mostraMessaggio; else messaggioAlternativo">
+  Il messaggio è visibile!
+</p>
+
+<ng-template #messaggioAlternativo>
+  <p>Il messaggio è nascosto.</p>
+</ng-template>

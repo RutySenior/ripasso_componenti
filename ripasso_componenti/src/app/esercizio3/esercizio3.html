@@ -1,0 +1,14 @@
+<h2>Gestione Studenti</h2>
+
+<div>
+  <input type="text" placeholder="Nome studente" [(ngModel)]="nuovoNome">
+  <input type="number" placeholder="Voto" [(ngModel)]="nuovoVoto">
+  <button (click)="aggiungiStudente()">Aggiungi</button>
+</div>
+
+<ul>
+  <li *ngFor="let studente of studenti; let i = index">
+    {{ studente.nome }} - Voto: {{ studente.voto }}
+    <button (click)="eliminaStudente(i)">Elimina</button>
+  </li>
+</ul>
