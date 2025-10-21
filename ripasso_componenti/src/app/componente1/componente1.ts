@@ -7,5 +7,5 @@ import { Component, Input } from '@angular/core';
   styleUrl: './componente1.css'
 })
 export class Componente1 {
-  @Input() testo = ''; //riceve il valore dal padre
+  @Input() testo = ''; //può ricevere dati dal padre
 }
